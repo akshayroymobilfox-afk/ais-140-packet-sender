@@ -1,0 +1,8 @@
+{
+  "name": "AIS 140 Packet Sender",
+  "description": "AIS-140 VLT GPS telematics packet generator and TCP socket sender for Login, PVT, Health, and Emergency (EPB) packets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
